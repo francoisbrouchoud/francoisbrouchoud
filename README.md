@@ -29,7 +29,7 @@ Evaluation of large language models on Swiss Federal Supreme Court cases, with f
 `LLMs` `Legal NLP` `Research`
 
 ### [LLMs Prompted for Legal Context Refuse More](https://arxiv.org/abs/2610.26211)
-Co-authored arXiv preprint (2026) related to the master thesis. Shows that small on-premises LLMs refuse benign legal questions more often when the prompt adds a legal context.  
+Co-authored preprint (2026) related to the master thesis. Shows that small on-premises LLMs refuse benign legal questions more often when the prompt adds a legal context.  
 `LLMs` `Over-refusal` `Legal NLP`
 
 ---
