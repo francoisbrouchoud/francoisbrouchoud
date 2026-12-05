@@ -22,7 +22,7 @@ Dashboard centralizing RegBL-based energy indicators to support comparison betwe
 
 ### [Bachelor thesis — Secure Energy Building Advisor](https://github.com/francoisbrouchoud/BachelorThesis_SecureEnergyBuildingAdvisor)
 RegBL-based web platform advising residents on building renovation opportunities using official Swiss building data.  
-`Angular` `.NET` `DevSecOps` &nbsp;·&nbsp; [live platform](https://energyadvisor.iemweb.hevs.ch/)
+`Angular` `.NET` `DevSecOps` &nbsp;·&nbsp; [live platform](https://energyadvisor.brouchoud.dev/)
 
 ### Master thesis — LLMs for sensitive legal cases *(2026)*
 Evaluation of large language models on Swiss Federal Supreme Court cases, with focus on over-refusal, confidentiality, accuracy and traceability.  
