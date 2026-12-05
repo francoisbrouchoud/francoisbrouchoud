@@ -24,9 +24,13 @@ Dashboard centralizing RegBL-based energy indicators to support comparison betwe
 RegBL-based web platform advising residents on building renovation opportunities using official Swiss building data.  
 `Angular` `.NET` `DevSecOps` &nbsp;·&nbsp; [live platform](https://energyadvisor.iemweb.hevs.ch/)
 
-### Master thesis — LLMs for sensitive legal cases *(in progress)*
+### Master thesis — LLMs for sensitive legal cases *(2026)*
 Evaluation of large language models on Swiss Federal Supreme Court cases, with focus on over-refusal, confidentiality, accuracy and traceability.  
 `LLMs` `Legal NLP` `Research`
+
+### [LLMs Prompted for Legal Context Refuse More](https://arxiv.org/abs/2610.26211)
+Co-authored arXiv preprint (2026) related to the master thesis. Shows that small on-premises LLMs refuse benign legal questions more often when the prompt adds a legal context.  
+`LLMs` `Over-refusal` `Legal NLP`
 
 ---
 
